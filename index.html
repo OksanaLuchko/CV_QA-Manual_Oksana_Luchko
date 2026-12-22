@@ -334,18 +334,23 @@
     <div>
       <div class="section-label">Tech Skills</div>
       <ul class="skill-list">
-        <li>AI tools: Claude, Cursor, ChatGPT</li>
-        <li>ADB / adb logcat</li>
-        <li>TestRail / Qase / QA Vault</li>
-        <li>ClickUp / Jira / Confluence</li>
-        <li>Notion</li>
-        <li>Postman / Swagger</li>
-        <li>SQL (basic, MySQL)</li>
-        <li>Chrome DevTools</li>
-        <li>Figma</li>
-        <li>Jenkins</li>
-        <li>GitHub / GitHub CLI</li>
+        <li><strong>AI in QA:</strong> Claude Code + MCP (Qase, Playwright); Claude, Cursor, ChatGPT; testing LLM outputs, hallucinations, prompt injection</li>
+        <li><strong>Testing:</strong> functional, regression, smoke, sanity, exploratory, negative, UI/UX, crossbrowser, mobile, API, database; boundary values, equivalence classes</li>
+        <li><strong>API &amp; databases:</strong> Postman, Swagger, PostgreSQL, MySQL, Supabase, SQL</li>
+        <li><strong>Debugging:</strong> Chrome DevTools, ADB, adb logcat, log analysis</li>
+        <li><strong>Tools:</strong> Qase, TestRail, QA Vault, Jira, ClickUp, Notion, Figma, Git/GitHub, GitHub CLI, Jenkins, JMeter</li>
+        <li><strong>Platforms:</strong> macOS, Windows, Android (devices, APK installs)</li>
+        <li><strong>Process:</strong> Agile/Scrum, requirements review, acceptance criteria, release readiness</li>
       </ul>
+    </div>
+
+    <div>
+      <div class="section-label">Currently Learning</div>
+      <div class="pill-list">
+        <span class="pill">JavaScript</span>
+        <span class="pill">Playwright</span>
+        <span class="pill">Test automation</span>
+      </div>
     </div>
 
     <div>
@@ -398,7 +403,7 @@
     <section>
       <div class="main-section-label">About Me</div>
       <p class="about-text">
-        Detail-oriented QA Engineer with hands-on experience in manual testing of web, desktop, and Android mobile applications, API testing, and database validation. Skilled in writing test cases, managing full bug lifecycles, and testing complex multi-role, real-time, and multi-tenant systems on commercial outsourcing/outstaffing projects. Experienced in AI-driven QA workflows (Claude, Cursor): using AI for requirements analysis, test design, and log investigation while critically validating its output. Background in management and legal education strengthens analytical thinking and client communication.
+        Manual QA Engineer with 2.5 years of commercial experience testing web, desktop (Electron, macOS) and Android applications. Experienced in functional, regression, smoke, exploratory, API and database testing, and in tracing issues to their root cause through logs. Runs AI-driven regression with Claude Code and Playwright and always verifies the agent's results manually. Has tested SaaS products with payments, real-time features, multi-tenant data and AI content generation. Currently learning test automation with JavaScript and Playwright.
       </p>
     </section>
 
@@ -416,6 +421,7 @@
         <div class="ai-block">
           <div class="ai-label">AI in QA Workflow — all projects</div>
           <ul class="bullets">
+            <li>Ran AI-driven regression with Claude Code + Playwright: Qase test suites connected via MCP, the agent executed cases and reported results back to Qase; always reviewed the agent's output manually</li>
             <li>Used Claude and Cursor to analyze requirements and user stories, uncover gaps, and identify edge cases and risk areas before development</li>
             <li>Generated and refined test scenarios and test cases with AI, reviewing them for accuracy and coverage instead of accepting output blindly</li>
             <li>Used AI to analyze logs (adb logcat, WorkManager, Supabase) and build root-cause hypotheses, then verified them manually</li>
@@ -451,11 +457,12 @@
           <div class="project-name">Creator-Agency Management SaaS (client project)</div>
           <div class="project-tech">Electron + React desktop, Hono API, PostgreSQL, WebSocket</div>
           <ul class="bullets">
-            <li>Manual and regression testing of a multi-role Electron desktop application (Agency Owner, Chatter-VA, Manager, Trainee)</li>
-            <li>Maintained test cases and test runs in QA Vault and Qase; authored 100+ test cases covering core user flows</li>
+            <li>Set up the app locally for AI regression runs, then performed manual smoke testing on release builds</li>
+            <li>Tested a multi-role app (Owner, Manager, Chatter-VA, Trainee): RBAC, tenant data isolation, real-time chats and notifications</li>
             <li>Tested real-time WebSocket features: fan chat, internal chat, notifications, clock-in heartbeat</li>
-            <li>Validated RBAC behavior across roles and multi-tenant data isolation</li>
+            <li>Maintained test cases and test runs in QA Vault and Qase; authored 100+ test cases covering core user flows</li>
             <li>Performed integration testing of OF Connector sync (bidirectional chat and media sync)</li>
+            <li>Found a macOS installation issue in a release build: after unzipping, macOS reported the app as damaged and would not launch it</li>
           </ul>
         </div>
 
@@ -463,10 +470,11 @@
           <div class="project-name">Multi-tenant AI SaaS Platform (client project)</div>
           <div class="project-tech">Next.js, Supabase, Stripe environment</div>
           <ul class="bullets">
-            <li>Tested a complex multi-tenant product: authentication, onboarding, admin portal, chat, outreach campaigns, and settings</li>
+            <li>Tested AI content generation (video, scripts and publishing sequences) and Stripe payment flows</li>
+            <li>Evaluated LLM outputs for relevance, tone and hallucinations; tested prompt injection, system prompt extraction and cross-tenant data leakage</li>
             <li>Performed formal QA passes on features with PASS/CONCERNS/FAIL verdicts against acceptance criteria across 15+ stories/releases</li>
             <li>Identified bugs across multiple layers: logic issues (state management in wizard flows), accessibility gaps (dialog aria semantics), and UI regressions (stacked modals)</li>
-            <li>Tested edge cases: form validation, security (tenant isolation, RLS policies), and performance (large datasets, concurrent operations)</li>
+            <li>Validated data in PostgreSQL with SQL queries; tested edge cases: form validation, security (tenant isolation, RLS policies), and performance (large datasets, concurrent operations)</li>
           </ul>
         </div>
       </div>
